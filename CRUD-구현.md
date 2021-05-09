@@ -10,19 +10,27 @@
 # Read 함수 설명
 ## Allreadtodo(), readTodo()
 * void readTodo(Todolist t)     
-  - createTodo()로 추가한 값 하나를 출력하는 함수이다.        
+<pre>
+  - createTodo()로 추가한 값 하나를 출력하는 함수이다.     
+</pre>   
 * void Allreadtodo(Todolist *t)         
-  - createTodo()로 추가한 구조체 배열 값 전부를 출력하는 함수이다.      
+<pre>
+  - createTodo()로 추가한 구조체 배열 값 전부를 출력하는 함수이다. 
+</pre>     
 ![image](https://user-images.githubusercontent.com/82189638/117561699-11049380-b0d4-11eb-984e-5c82243f11d7.png)
 
 # Update 함수 설명
 ## UpdateTodo()
 * int UpdateTodo(Todolist *t)
-  - 구조체 배열에서 원하는 인덱스 값에 따라 사용자(PIN, Name), 할 일, 시간(분), 우선순위 값을 수정하는 함수이다.    
+<pre>
+  - 구조체 배열에서 원하는 인덱스 값에 따라 사용자(PIN, Name), 할 일, 시간(분), 우선순위 값을 수정하는 함수이다.  
+</pre> 
 ![image](https://user-images.githubusercontent.com/82189638/117561744-82444680-b0d4-11eb-897f-af3ced573ceb.png)
 
 # Delete 함수 설명
 ## deleteTodo()
 * int deleteTodo(Todolist *t)    
+<pre>
   - 구조체 배열에서 원하는 인덱스 값에 따라 사용자(PIN, Name), 할 일, 시간(분), 우선순위 값을 삭제하는 함수이다.
+</pre>
 ![image](https://user-images.githubusercontent.com/82189638/117561768-ab64d700-b0d4-11eb-88c1-9a66e41692f0.png)
