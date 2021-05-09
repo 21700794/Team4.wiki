@@ -1,8 +1,8 @@
 # Create 함수 설명
 ## createTodo()
 * int createTodo(Todolist *t)      
-- 사용자(PIN, Name), 할 일, 시간(분), 우선순위 값을 입력하는 함수이다.
-- main 함수에서 count 값을 조절하기 위해 1을 반환한다.
+  - 사용자(PIN, Name), 할 일, 시간(분), 우선순위 값을 입력하는 함수이다.
+  - main 함수에서 count 값을 조절하기 위해 1을 반환한다.
 ![image](https://user-images.githubusercontent.com/82189638/117561678-dc90d780-b0d3-11eb-986f-9b72ed38231f.png)
 
 # Read 함수 설명
