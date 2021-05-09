@@ -1,5 +1,6 @@
 # Create 함수 설명
 ## createTodo()
+### 함수 선언
 * int createTodo(Todolist *t)      
 <pre>
   - 사용자(PIN, Name), 할 일, 시간(분), 우선순위 값을 입력하는 함수이다.
@@ -9,6 +10,7 @@
 
 # Read 함수 설명
 ## Allreadtodo(), readTodo()
+### 함수 선언
 * void readTodo(Todolist t)     
 <pre>
   - createTodo()로 추가한 값 하나를 출력하는 함수이다.     
@@ -21,6 +23,7 @@
 
 # Update 함수 설명
 ## UpdateTodo()
+### 함수 선언
 * int UpdateTodo(Todolist *t)
 <pre>
   - 구조체 배열에서 원하는 인덱스 값에 따라 사용자(PIN, Name), 할 일, 시간(분), 우선순위 값을 수정하는 함수이다.  
@@ -29,6 +32,7 @@
 
 # Delete 함수 설명
 ## deleteTodo()
+### 함수 선언
 * int deleteTodo(Todolist *t)    
 <pre>
   - 구조체 배열에서 원하는 인덱스 값에 따라 사용자(PIN, Name), 할 일, 시간(분), 우선순위 값을 삭제하는 함수이다.
