@@ -10,5 +10,6 @@
   - searchprior - 우선순위에 해당하는 할 일의 리스트를 검색하는 함수   
   </pre>
 ### 결과
+
 ![image](https://github.com/21700794/Team4/blob/main/screenshots/uid%EB%A1%9C%20%EA%B2%80%EC%83%89.PNG?raw=true)
 ![image](https://github.com/21700794/Team4/blob/main/screenshots/%EC%9A%B0%EC%84%A0%EC%88%9C%EC%9C%84%EB%A1%9C%20%EA%B2%80%EC%83%89.PNG?raw=true)
