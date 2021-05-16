@@ -1,6 +1,5 @@
 # FIleIO 함수 설명
-## Allreadtodo(), readTodo()
-### 함수 선언
+## 함수 선언
 * int fileopen(int BOOL); int fileread(Todolist * list); void writefile(Todolist * list); FILE * subfile(char * filename)
 ### 소스 코드
 ![image](https://github.com/Jiwon96/2021OSSL_JJW/blob/main/screenshots/fileopen%20%EC%86%8C%EC%8A%A4%EC%BD%94%EB%93%9C.PNG?raw=true)
